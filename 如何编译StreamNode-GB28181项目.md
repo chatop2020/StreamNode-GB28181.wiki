@@ -1,4 +1,3 @@
-# 编译要求
 ## 操作系统要求
 - 你的操作系统必须支持.net core 3.1 (下载地址：https://dotnet.microsoft.com/download/dotnet-core/3.1)根据自己的操作系统下载不同的.net core3.1安装包
 - 如果你是Windows操作系统，必须安装.net framework4.0及以上(下载地址：https://dotnet.microsoft.com/download/dotnet-framework/net40)，可以选择4.7.1
